@@ -89,7 +89,7 @@ function goToCard(index) {
 for (let i = 0; i < dots.length; i++) {
     dots[i].style.backgroundColor = "";
     dots[i].classList.remove("w-5");
-    dots[i].classList.add("w-3", "h-3"); // ✅ ارتفاع ثابت
+    dots[i].classList.add("w-3", "h-3");
     dots[i].setAttribute("aria-selected", "false");
 }
 
