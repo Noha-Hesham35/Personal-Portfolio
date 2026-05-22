@@ -86,8 +86,6 @@ function goToCard(index) {
     const cardWidth = 100 / visibleCards;
     carousel.style.transform = `translateX(${currentIndex * cardWidth}%)`;
 
-    // شيل اللون من كل الـ dots
-// شيل اللون من كل الـ dots
 for (let i = 0; i < dots.length; i++) {
     dots[i].style.backgroundColor = "";
     dots[i].classList.remove("w-5");
@@ -95,10 +93,9 @@ for (let i = 0; i < dots.length; i++) {
     dots[i].setAttribute("aria-selected", "false");
 }
 
-// حط اللون على الـ dot المتفعل
 dots[currentIndex].style.backgroundColor = "var(--color-accent)";
 dots[currentIndex].classList.remove("w-3");
-dots[currentIndex].classList.add("w-5", "h-3"); // ✅ عرض أكبر وارتفاع ثابت
+dots[currentIndex].classList.add("w-5", "h-3");
 dots[currentIndex].setAttribute("aria-selected", "true");
 }
 
@@ -125,9 +122,6 @@ for (let i = 0; i < dots.length; i++) {
 }
 goToCard(0);
 
-
-
-
 //Scroll to Top Button
 let scrollToTopBtn = document.getElementById("scroll-to-top")
 
@@ -149,7 +143,6 @@ scrollToTopBtn.addEventListener("click",function()
     window.scrollTo({ top: 0, behavior: "smooth" });
 })
 
-
 let sidebar = document.getElementById("settings-sidebar")
 let closeBtn = document.getElementById("close-settings")
 let resetBtn = document.getElementById("reset-settings")
@@ -165,7 +158,6 @@ closeBtn.addEventListener("click",function()
   sidebar.classList.add("translate-x-full")
   sidebar.setAttribute("aria-hidden", "true");
 })
-
 
 let themes = [
   { name: "موف",        primary: "#7C3AED", secondary: "#6D28D9", accent: "#8B5CF6" },
@@ -238,7 +230,6 @@ for (let i = 0; i < fontBtns.length; i++) {
 }
   localStorage.setItem("selectedFont", font);
 }
-
 
 resetBtn.addEventListener("click", function(){
   localStorage.removeItem("selectedTheme");
